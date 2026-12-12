@@ -1,0 +1,12 @@
+[package]
+name = "LinuxResouces"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+getset = "0.1.7"
+serde = { version = "1.0.230", features = ["derive"] }
+
+[[bin]]
+name = "LinuxResouces"
+path = "main.rs"

@@ -1,0 +1,19 @@
+# 输出结果
+```
+core::option::Option<&LinuxResouces::LinuxResources>
+core::option::Option<&&LinuxResouces::LinuxResources>
+&&LinuxResouces::LinuxResources
+compare
+===linux_resources.as_ref()?
+&core::option::Option<LinuxResouces::LinuxCpu>
+core::option::Option<&LinuxResouces::LinuxCpu>
+===linux_resources?
+&core::option::Option<LinuxResouces::LinuxCpu>
+core::option::Option<&LinuxResouces::LinuxCpu>
+===(*linux_resources?)
+&core::option::Option<LinuxResouces::LinuxCpu>
+core::option::Option<&LinuxResouces::LinuxCpu>
+===toy
+core::option::Option<&&&&&LinuxResouces::LinuxResources>
+core::option::Option<&LinuxResouces::LinuxCpu>
+```
